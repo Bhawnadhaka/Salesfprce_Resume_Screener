@@ -1,0 +1,39 @@
+Daniel King
+Email: daniel.king.92@email.com
+Phone: +91-7696893902
+Location: Ahmedabad, India
+
+PROFESSIONAL SUMMARY
+Recent graduate with 0 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Intern - Salesforce | Tech Mahindra | 2024 (6 months)
+
+• Assisted in configuring custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Supported basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• 
+• 
+
+
+ACADEMIC PROJECTS (if applicable)
+• Built a custom Salesforce application for student management system
+• Created automated workflows for leave management process
+• Developed reports and dashboards for academic performance tracking
+
+
+TECHNICAL SKILLS
+Salesforce, Workflow Rules, Validation Rules, Custom Objects, Data Loader, Project Management, Python, Java, Agile, SQL, HTML
+
+CERTIFICATIONS
+• Salesforce Certified Administrator
+• Salesforce Certified Platform Developer I
+
+
+EDUCATION
+Bachelor of Technology in Computer Science
+Graduated: 2020

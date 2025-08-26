@@ -1,0 +1,40 @@
+Mary Lawrence
+Email: mary.lawrence.88@email.com
+Phone: +91-8086775997
+Location: Indore, India
+
+PROFESSIONAL SUMMARY
+Experienced DevOps Engineer with 8 years of expertise in software development, 
+system design, and project delivery. Passionate about building scalable applications and 
+working with cutting-edge technologies.
+
+WORK EXPERIENCE
+
+DevOps Engineer | Tech Mahindra | 2016-2024
+• Developed and maintained web applications using modern frameworks and technologies
+• Built RESTful APIs and microservices architecture for scalable backend systems
+• Implemented responsive frontend interfaces with excellent user experience
+• Collaborated with cross-functional teams including designers, product managers, and QA
+• Participated in code reviews, testing, and deployment processes
+• Optimized application performance and database queries for improved efficiency
+• Mentored junior developers and contributed to technical documentation
+
+
+Software Developer | Amazon | 2014-2016
+• Developed web applications using various programming languages and frameworks
+• Worked on database design, optimization, and data migration projects
+• Implemented automated testing and continuous integration processes
+• Collaborated with business stakeholders to understand and deliver requirements
+
+
+TECHNICAL SKILLS
+Git, SQL, Communication, HTML, Java, Spring Boot, Flask, MySQL, Microservices, Redis, Angular, PostgreSQL
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Graduated: 2017
+
+PROJECTS
+• Built e-commerce platform with payment gateway integration
+• Developed real-time chat application using WebSocket technology
+• Created data analytics dashboard for business intelligence

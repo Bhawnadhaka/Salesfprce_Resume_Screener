@@ -1,0 +1,1202 @@
+[
+  {
+    "filename": "sf_expert_011.txt",
+    "label": "highly_relevant",
+    "experience_years": 11,
+    "skills_count": 16,
+    "cert_count": 2,
+    "location": "Indore"
+  },
+  {
+    "filename": "sf_beginner_019.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "other_tech_060.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_beginner_034.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 9,
+    "cert_count": 2,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "other_tech_018.txt",
+    "label": "irrelevant",
+    "experience_years": 4,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Pune"
+  },
+  {
+    "filename": "sf_beginner_013.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 9,
+    "cert_count": 2,
+    "location": "Pune"
+  },
+  {
+    "filename": "sf_beginner_059.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "other_tech_040.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_beginner_012.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 9,
+    "cert_count": 2,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_expert_030.txt",
+    "label": "highly_relevant",
+    "experience_years": 7,
+    "skills_count": 12,
+    "cert_count": 4,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_expert_015.txt",
+    "label": "highly_relevant",
+    "experience_years": 12,
+    "skills_count": 19,
+    "cert_count": 2,
+    "location": "Indore"
+  },
+  {
+    "filename": "sf_beginner_002.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 11,
+    "cert_count": 2,
+    "location": "Kochi"
+  },
+  {
+    "filename": "other_tech_051.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 13,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_beginner_026.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 9,
+    "cert_count": 2,
+    "location": "Delhi"
+  },
+  {
+    "filename": "sf_beginner_056.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "sf_expert_020.txt",
+    "label": "highly_relevant",
+    "experience_years": 9,
+    "skills_count": 14,
+    "cert_count": 2,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_011.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Indore"
+  },
+  {
+    "filename": "other_tech_058.txt",
+    "label": "irrelevant",
+    "experience_years": 7,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_020.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 8,
+    "cert_count": 1,
+    "location": "Hyderabad"
+  },
+  {
+    "filename": "sf_beginner_041.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_010.txt",
+    "label": "irrelevant",
+    "experience_years": 4,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "sf_expert_023.txt",
+    "label": "highly_relevant",
+    "experience_years": 11,
+    "skills_count": 19,
+    "cert_count": 4,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_expert_009.txt",
+    "label": "highly_relevant",
+    "experience_years": 5,
+    "skills_count": 14,
+    "cert_count": 4,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_022.txt",
+    "label": "irrelevant",
+    "experience_years": 2,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "other_tech_006.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_044.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 13,
+    "cert_count": 0,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_beginner_023.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "sf_expert_010.txt",
+    "label": "highly_relevant",
+    "experience_years": 4,
+    "skills_count": 15,
+    "cert_count": 2,
+    "location": "Hyderabad"
+  },
+  {
+    "filename": "other_tech_048.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "other_tech_002.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_beginner_031.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Hyderabad"
+  },
+  {
+    "filename": "sf_beginner_048.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 10,
+    "cert_count": 2,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_042.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_expert_013.txt",
+    "label": "highly_relevant",
+    "experience_years": 7,
+    "skills_count": 15,
+    "cert_count": 2,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_014.txt",
+    "label": "irrelevant",
+    "experience_years": 2,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_054.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 11,
+    "cert_count": 2,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_024.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 8,
+    "cert_count": 2,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_beginner_035.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_038.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 14,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_026.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Delhi"
+  },
+  {
+    "filename": "other_tech_055.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 13,
+    "cert_count": 0,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "other_tech_030.txt",
+    "label": "irrelevant",
+    "experience_years": 7,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_expert_028.txt",
+    "label": "highly_relevant",
+    "experience_years": 6,
+    "skills_count": 13,
+    "cert_count": 5,
+    "location": "Indore"
+  },
+  {
+    "filename": "sf_beginner_050.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 7,
+    "cert_count": 0,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_043.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 8,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_beginner_053.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 12,
+    "cert_count": 2,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "other_tech_059.txt",
+    "label": "irrelevant",
+    "experience_years": 4,
+    "skills_count": 13,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "other_tech_020.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Indore"
+  },
+  {
+    "filename": "other_tech_039.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_045.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "sf_beginner_017.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 8,
+    "cert_count": 2,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_beginner_014.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_beginner_057.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_expert_027.txt",
+    "label": "highly_relevant",
+    "experience_years": 11,
+    "skills_count": 19,
+    "cert_count": 5,
+    "location": "Hyderabad"
+  },
+  {
+    "filename": "other_tech_029.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Indore"
+  },
+  {
+    "filename": "sf_beginner_049.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 7,
+    "cert_count": 2,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_040.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 10,
+    "cert_count": 1,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_036.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 10,
+    "cert_count": 2,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_beginner_058.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 9,
+    "cert_count": 2,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_036.txt",
+    "label": "irrelevant",
+    "experience_years": 2,
+    "skills_count": 14,
+    "cert_count": 0,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_047.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 10,
+    "cert_count": 2,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "other_tech_057.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "other_tech_031.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_011.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "sf_beginner_010.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 7,
+    "cert_count": 2,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_beginner_007.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 11,
+    "cert_count": 2,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_beginner_044.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 10,
+    "cert_count": 2,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_expert_014.txt",
+    "label": "highly_relevant",
+    "experience_years": 6,
+    "skills_count": 13,
+    "cert_count": 5,
+    "location": "Indore"
+  },
+  {
+    "filename": "sf_expert_022.txt",
+    "label": "highly_relevant",
+    "experience_years": 11,
+    "skills_count": 13,
+    "cert_count": 4,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "other_tech_046.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_beginner_039.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 7,
+    "cert_count": 2,
+    "location": "Pune"
+  },
+  {
+    "filename": "sf_expert_003.txt",
+    "label": "highly_relevant",
+    "experience_years": 9,
+    "skills_count": 14,
+    "cert_count": 4,
+    "location": "Chennai"
+  },
+  {
+    "filename": "other_tech_049.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "other_tech_034.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_beginner_009.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 11,
+    "cert_count": 2,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "sf_expert_019.txt",
+    "label": "highly_relevant",
+    "experience_years": 5,
+    "skills_count": 16,
+    "cert_count": 2,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_042.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "other_tech_007.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Hyderabad"
+  },
+  {
+    "filename": "sf_beginner_033.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 7,
+    "cert_count": 2,
+    "location": "Kochi"
+  },
+  {
+    "filename": "other_tech_024.txt",
+    "label": "irrelevant",
+    "experience_years": 2,
+    "skills_count": 14,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_beginner_008.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 10,
+    "cert_count": 1,
+    "location": "Indore"
+  },
+  {
+    "filename": "sf_expert_021.txt",
+    "label": "highly_relevant",
+    "experience_years": 10,
+    "skills_count": 19,
+    "cert_count": 2,
+    "location": "Indore"
+  },
+  {
+    "filename": "other_tech_050.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Pune"
+  },
+  {
+    "filename": "other_tech_043.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_016.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 13,
+    "cert_count": 0,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_expert_006.txt",
+    "label": "highly_relevant",
+    "experience_years": 4,
+    "skills_count": 17,
+    "cert_count": 2,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_054.txt",
+    "label": "irrelevant",
+    "experience_years": 2,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_005.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 12,
+    "cert_count": 1,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_047.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_beginner_055.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Delhi"
+  },
+  {
+    "filename": "sf_beginner_018.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 8,
+    "cert_count": 0,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_004.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 8,
+    "cert_count": 0,
+    "location": "Indore"
+  },
+  {
+    "filename": "other_tech_019.txt",
+    "label": "irrelevant",
+    "experience_years": 7,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_046.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 12,
+    "cert_count": 2,
+    "location": "Pune"
+  },
+  {
+    "filename": "other_tech_013.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 13,
+    "cert_count": 0,
+    "location": "Chennai"
+  },
+  {
+    "filename": "other_tech_004.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Chennai"
+  },
+  {
+    "filename": "other_tech_056.txt",
+    "label": "irrelevant",
+    "experience_years": 3,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_beginner_028.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_beginner_001.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_beginner_016.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 10,
+    "cert_count": 1,
+    "location": "Indore"
+  },
+  {
+    "filename": "sf_expert_005.txt",
+    "label": "highly_relevant",
+    "experience_years": 5,
+    "skills_count": 12,
+    "cert_count": 5,
+    "location": "Chennai"
+  },
+  {
+    "filename": "other_tech_027.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Pune"
+  },
+  {
+    "filename": "sf_beginner_045.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "other_tech_023.txt",
+    "label": "irrelevant",
+    "experience_years": 2,
+    "skills_count": 13,
+    "cert_count": 0,
+    "location": "Pune"
+  },
+  {
+    "filename": "sf_expert_004.txt",
+    "label": "highly_relevant",
+    "experience_years": 9,
+    "skills_count": 13,
+    "cert_count": 4,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_037.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_expert_024.txt",
+    "label": "highly_relevant",
+    "experience_years": 9,
+    "skills_count": 17,
+    "cert_count": 4,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "sf_beginner_003.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 10,
+    "cert_count": 1,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_expert_016.txt",
+    "label": "highly_relevant",
+    "experience_years": 11,
+    "skills_count": 18,
+    "cert_count": 3,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_beginner_030.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 8,
+    "cert_count": 1,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "other_tech_008.txt",
+    "label": "irrelevant",
+    "experience_years": 4,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_expert_026.txt",
+    "label": "highly_relevant",
+    "experience_years": 8,
+    "skills_count": 12,
+    "cert_count": 5,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "other_tech_001.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 14,
+    "cert_count": 0,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "other_tech_025.txt",
+    "label": "irrelevant",
+    "experience_years": 2,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_beginner_027.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Chennai"
+  },
+  {
+    "filename": "other_tech_015.txt",
+    "label": "irrelevant",
+    "experience_years": 4,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "sf_expert_008.txt",
+    "label": "highly_relevant",
+    "experience_years": 7,
+    "skills_count": 13,
+    "cert_count": 5,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_006.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 8,
+    "cert_count": 1,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_beginner_060.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 11,
+    "cert_count": 1,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "sf_expert_029.txt",
+    "label": "highly_relevant",
+    "experience_years": 5,
+    "skills_count": 16,
+    "cert_count": 3,
+    "location": "Hyderabad"
+  },
+  {
+    "filename": "sf_beginner_037.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 10,
+    "cert_count": 2,
+    "location": "Hyderabad"
+  },
+  {
+    "filename": "sf_beginner_015.txt",
+    "label": "moderate",
+    "experience_years": 3,
+    "skills_count": 11,
+    "cert_count": 2,
+    "location": "Indore"
+  },
+  {
+    "filename": "other_tech_009.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "other_tech_033.txt",
+    "label": "irrelevant",
+    "experience_years": 4,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Kolkata"
+  },
+  {
+    "filename": "sf_beginner_025.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 9,
+    "cert_count": 2,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_expert_017.txt",
+    "label": "highly_relevant",
+    "experience_years": 8,
+    "skills_count": 17,
+    "cert_count": 3,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "other_tech_017.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_beginner_022.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 7,
+    "cert_count": 2,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_expert_018.txt",
+    "label": "highly_relevant",
+    "experience_years": 9,
+    "skills_count": 15,
+    "cert_count": 4,
+    "location": "Kochi"
+  },
+  {
+    "filename": "other_tech_005.txt",
+    "label": "irrelevant",
+    "experience_years": 7,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Kochi"
+  },
+  {
+    "filename": "sf_beginner_038.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 9,
+    "cert_count": 1,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_012.txt",
+    "label": "irrelevant",
+    "experience_years": 5,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_021.txt",
+    "label": "moderate",
+    "experience_years": 0,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Delhi"
+  },
+  {
+    "filename": "other_tech_003.txt",
+    "label": "irrelevant",
+    "experience_years": 6,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Jaipur"
+  },
+  {
+    "filename": "sf_beginner_052.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 11,
+    "cert_count": 2,
+    "location": "Pune"
+  },
+  {
+    "filename": "sf_expert_002.txt",
+    "label": "highly_relevant",
+    "experience_years": 6,
+    "skills_count": 15,
+    "cert_count": 5,
+    "location": "Chennai"
+  },
+  {
+    "filename": "sf_expert_007.txt",
+    "label": "highly_relevant",
+    "experience_years": 4,
+    "skills_count": 14,
+    "cert_count": 3,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_expert_001.txt",
+    "label": "highly_relevant",
+    "experience_years": 6,
+    "skills_count": 15,
+    "cert_count": 2,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_028.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_052.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 11,
+    "cert_count": 0,
+    "location": "Bangalore"
+  },
+  {
+    "filename": "other_tech_021.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 14,
+    "cert_count": 0,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "other_tech_035.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Delhi"
+  },
+  {
+    "filename": "sf_beginner_029.txt",
+    "label": "moderate",
+    "experience_years": 2,
+    "skills_count": 10,
+    "cert_count": 2,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "sf_beginner_032.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 7,
+    "cert_count": 0,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_beginner_051.txt",
+    "label": "moderate",
+    "experience_years": 1,
+    "skills_count": 10,
+    "cert_count": 0,
+    "location": "Mumbai"
+  },
+  {
+    "filename": "other_tech_053.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 12,
+    "cert_count": 0,
+    "location": "Indore"
+  },
+  {
+    "filename": "other_tech_032.txt",
+    "label": "irrelevant",
+    "experience_years": 8,
+    "skills_count": 9,
+    "cert_count": 0,
+    "location": "Delhi"
+  },
+  {
+    "filename": "other_tech_041.txt",
+    "label": "irrelevant",
+    "experience_years": 1,
+    "skills_count": 14,
+    "cert_count": 0,
+    "location": "Lucknow"
+  },
+  {
+    "filename": "sf_expert_025.txt",
+    "label": "highly_relevant",
+    "experience_years": 8,
+    "skills_count": 15,
+    "cert_count": 5,
+    "location": "Ahmedabad"
+  },
+  {
+    "filename": "sf_expert_012.txt",
+    "label": "highly_relevant",
+    "experience_years": 12,
+    "skills_count": 13,
+    "cert_count": 3,
+    "location": "Kolkata"
+  }
+]

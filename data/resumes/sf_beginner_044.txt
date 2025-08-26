@@ -1,0 +1,34 @@
+Cynthia Fisher
+Email: cynthia.fisher.84@email.com
+Phone: +91-9010240880
+Location: Chennai, India
+
+PROFESSIONAL SUMMARY
+Motivated Salesforce professional with 2 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Salesforce Administrator | Wipro | 2022-2024
+• Managed user accounts, profiles, and permission sets for organization of 200+ users
+• Configured custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Implemented basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• Provided user training and support for Salesforce adoption
+• Documented business processes and created user guides
+
+
+
+TECHNICAL SKILLS
+Dashboards, Process Builder, Reports, Salesforce, Data Loader, Validation Rules, HTML, Java, SQL, Communication
+
+CERTIFICATIONS
+• Salesforce Certified Platform Developer I
+• Salesforce Certified Administrator
+
+
+EDUCATION
+Bachelor of Technology in Computer Science
+Graduated: 2022

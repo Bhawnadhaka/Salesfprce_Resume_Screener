@@ -1,0 +1,40 @@
+Derek Hernandez
+Email: derek.hernandez.44@email.com
+Phone: +91-7666674024
+Location: Bangalore, India
+
+PROFESSIONAL SUMMARY
+Experienced Frontend Developer with 4 years of expertise in software development, 
+system design, and project delivery. Passionate about building scalable applications and 
+working with cutting-edge technologies.
+
+WORK EXPERIENCE
+
+Frontend Developer | Cognizant | 2020-2024
+• Developed and maintained web applications using modern frameworks and technologies
+• Built RESTful APIs and microservices architecture for scalable backend systems
+• Implemented responsive frontend interfaces with excellent user experience
+• Collaborated with cross-functional teams including designers, product managers, and QA
+• Participated in code reviews, testing, and deployment processes
+• Optimized application performance and database queries for improved efficiency
+• Mentored junior developers and contributed to technical documentation
+
+
+Software Developer | Amazon | 2018-2020
+• Developed web applications using various programming languages and frameworks
+• Worked on database design, optimization, and data migration projects
+• Implemented automated testing and continuous integration processes
+• Collaborated with business stakeholders to understand and deliver requirements
+
+
+TECHNICAL SKILLS
+Agile, Project Management, CSS, Git, MongoDB, Docker, Microservices, Spring Boot, React, GraphQL
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Graduated: 2020
+
+PROJECTS
+• Built e-commerce platform with payment gateway integration
+• Developed real-time chat application using WebSocket technology
+• Created data analytics dashboard for business intelligence

@@ -1,0 +1,48 @@
+Ricardo Hicks
+Email: ricardo.hicks.13@email.com
+Phone: +91-7035879534
+Location: Indore, India
+
+PROFESSIONAL SUMMARY
+Senior Salesforce Developer with 6 years of comprehensive experience in designing, 
+developing, and implementing scalable Salesforce solutions. Expertise in custom development, 
+system integration, and platform optimization for enterprise clients across various industries.
+
+WORK EXPERIENCE
+
+Senior Salesforce Developer | Wipro | 2021-2024
+• Architected and developed complex Apex classes, triggers, and batch processes for business automation
+• Built responsive Lightning Web Components and Aura Components for enhanced user experience
+• Implemented comprehensive REST/SOAP API integrations with external systems including ERP and CRM platforms
+• Designed and optimized SOQL queries for large-scale data operations (1M+ records)
+• Led data migration projects using Data Loader, Bulk API, and custom ETL processes
+• Mentored team of 3 junior developers and conducted regular code reviews
+• Collaborated with business stakeholders to gather requirements and deliver solutions on time
+
+Salesforce Developer | Microsoft | 2018-2021
+• Developed custom objects, fields, page layouts, and record types based on business requirements
+• Created dynamic Visualforce pages with custom controllers and extensions
+• Implemented Process Builder, Flow, and Workflow solutions for business process automation
+• Built comprehensive reports, dashboards, and analytics for executive leadership
+• Managed user permissions, profiles, permission sets, and security configurations
+• Performed regular platform maintenance, monitoring, and performance optimization
+
+TECHNICAL SKILLS
+Salesforce Technologies: Formula Fields, Triggers, Data Loader, Lightning Framework, Visualforce, Sandbox
+Programming & Tools: Change Sets, SOSL, Validation Rules, Custom Objects, Git, Java, Python
+
+CERTIFICATIONS
+• Salesforce Certified App Builder
+• Salesforce Certified Administrator
+• Salesforce Certified Platform Developer I
+• Salesforce Certified Platform Developer II
+• Salesforce Certified Advanced Administrator
+
+EDUCATION
+Bachelor of Technology in Computer Science Engineering
+Graduated: 2015
+
+ACHIEVEMENTS
+• Delivered 17+ successful Salesforce projects with 98% client satisfaction
+• Reduced manual processing time by 67% through automation solutions
+• Led migration of 96332 records with zero data loss

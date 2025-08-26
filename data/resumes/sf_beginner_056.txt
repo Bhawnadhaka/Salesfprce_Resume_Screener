@@ -1,0 +1,36 @@
+Lindsey Hayes
+Email: lindsey.hayes.41@email.com
+Phone: +91-7691235361
+Location: Kolkata, India
+
+PROFESSIONAL SUMMARY
+Motivated Salesforce professional with 1 year of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Junior Salesforce Developer | HCL Technologies | 2023-2024
+
+• Configured custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Supported basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• 
+• Documented business processes and created user guides
+
+
+ACADEMIC PROJECTS (if applicable)
+• Built a custom Salesforce application for student management system
+• Created automated workflows for leave management process
+• Developed reports and dashboards for academic performance tracking
+
+
+TECHNICAL SKILLS
+Process Builder, Reports, Dashboards, Salesforce, Validation Rules, CSS, Project Management, JavaScript, Communication, Agile, Git
+
+
+
+EDUCATION
+Bachelor of Technology in Computer Science
+Graduated: 2020

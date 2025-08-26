@@ -1,0 +1,38 @@
+Priscilla Lester
+Email: priscilla.lester.16@email.com
+Phone: +91-9557710223
+Location: Ahmedabad, India
+
+PROFESSIONAL SUMMARY
+Recent graduate with 0 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Intern - Salesforce | Amazon | 2024 (6 months)
+
+• Assisted in configuring custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Supported basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• 
+• 
+
+
+ACADEMIC PROJECTS (if applicable)
+• Built a custom Salesforce application for student management system
+• Created automated workflows for leave management process
+• Developed reports and dashboards for academic performance tracking
+
+
+TECHNICAL SKILLS
+Workflow Rules, Custom Objects, Validation Rules, Process Builder, Python, Java, Teamwork, Project Management, SQL
+
+CERTIFICATIONS
+• Salesforce Certified Platform Developer I
+
+
+EDUCATION
+Bachelor of Technology in Computer Science
+Graduated: 2024

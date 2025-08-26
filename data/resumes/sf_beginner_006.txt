@@ -1,0 +1,33 @@
+Scott Fisher
+Email: scott.fisher.6@email.com
+Phone: +91-7284581571
+Location: Jaipur, India
+
+PROFESSIONAL SUMMARY
+Motivated Salesforce professional with 3 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Salesforce Administrator | Microsoft | 2022-2024
+• Managed user accounts, profiles, and permission sets for organization of 200+ users
+• Configured custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Implemented basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• Provided user training and support for Salesforce adoption
+• Documented business processes and created user guides
+
+
+
+TECHNICAL SKILLS
+Process Builder, Validation Rules, Dashboards, Python, JavaScript, Teamwork, Communication, Java
+
+CERTIFICATIONS
+• Salesforce Certified Platform Developer II
+
+
+EDUCATION
+Bachelor of Technology in Computer Science
+Graduated: 2022

@@ -1,0 +1,39 @@
+Kim Vance
+Email: kim.vance.86@email.com
+Phone: +91-7166240308
+Location: Pune, India
+
+PROFESSIONAL SUMMARY
+Recent graduate with 0 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Intern - Salesforce | Salesforce | 2024 (6 months)
+
+• Assisted in configuring custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Supported basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• 
+• 
+
+
+ACADEMIC PROJECTS (if applicable)
+• Built a custom Salesforce application for student management system
+• Created automated workflows for leave management process
+• Developed reports and dashboards for academic performance tracking
+
+
+TECHNICAL SKILLS
+Dashboards, Salesforce, Reports, CSS, Agile, Python, Git
+
+CERTIFICATIONS
+• Salesforce Certified Platform Developer II
+• Salesforce Certified Administrator
+
+
+EDUCATION
+Bachelor of Technology in Information Technology
+Graduated: 2024

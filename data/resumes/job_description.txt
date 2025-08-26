@@ -1,0 +1,45 @@
+Job Title: Salesforce Developer/Engineer
+
+Company: Tech Solutions Inc.
+Location: Bangalore, India
+Experience: 2-8 years
+
+Job Description:
+We are seeking a skilled Salesforce Developer to join our dynamic team. The ideal candidate will have strong experience in Salesforce development, customization, and integration with a passion for delivering high-quality solutions.
+
+Key Responsibilities:
+• Design and develop custom applications on the Salesforce platform using Apex, Visualforce, and Lightning components
+• Create and implement Salesforce solutions including workflows, process builder, and flow automation
+• Develop custom objects, fields, formulas, validation rules, and triggers based on business requirements
+• Build Lightning Web Components and Aura Components for enhanced user experience
+• Integrate Salesforce with external systems using REST/SOAP APIs and middleware solutions
+• Perform data migration and management using Data Loader, Bulk API, and ETL tools
+• Create comprehensive reports, dashboards, and analytics for business insights
+• Collaborate with business stakeholders to gather requirements and deliver solutions
+• Maintain code quality, documentation, and follow Salesforce best practices
+• Provide technical support and troubleshooting for existing Salesforce implementations
+
+Required Skills and Qualifications:
+• 2+ years of hands-on Salesforce development experience
+• Strong proficiency in Apex programming, SOQL, SOSL, and Salesforce development tools
+• Experience with Lightning Framework (Lightning Web Components and Aura Components)
+• Knowledge of Salesforce configuration including workflows, process builder, and flow
+• Understanding of Salesforce security model, sharing rules, and permission sets
+• Experience with version control systems (Git) and deployment tools (Change Sets, Metadata API)
+• Knowledge of web technologies: HTML, CSS, JavaScript, and modern frameworks
+• Experience with Salesforce integrations and API development
+• Strong problem-solving skills and attention to detail
+• Excellent communication and collaboration skills
+
+Preferred Qualifications:
+• Salesforce certifications (Platform Developer I/II, Administrator, App Builder)
+• Experience with Salesforce DX (SFDX) and CLI tools
+• Knowledge of CI/CD practices for Salesforce development
+• Experience with third-party Salesforce applications and AppExchange
+• Understanding of agile development methodologies
+• Experience with data modeling and database design
+• Knowledge of integration patterns and middleware solutions
+
+Education:
+• Bachelor's degree in Computer Science, Information Technology, or related field
+• Relevant certifications and continuous learning in Salesforce technologies

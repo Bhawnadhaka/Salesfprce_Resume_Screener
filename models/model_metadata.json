@@ -1,0 +1,31 @@
+{
+  "model_name": "random_forest",
+  "feature_names": [
+    "experience_years",
+    "skills_count",
+    "education_count",
+    "email_present",
+    "phone_present",
+    "text_length",
+    "word_count",
+    "avg_word_length",
+    "unique_words_ratio",
+    "uppercase_ratio",
+    "sf_core_skills_count",
+    "sf_advanced_skills_count",
+    "sf_tools_count",
+    "certification_count",
+    "exp_category",
+    "exp_skills_ratio",
+    "has_bachelor",
+    "has_master",
+    "has_engineering",
+    "tech_city"
+  ],
+  "is_trained": true,
+  "classes": [
+    "highly_relevant",
+    "irrelevant",
+    "moderate"
+  ]
+}

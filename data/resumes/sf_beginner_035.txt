@@ -1,0 +1,33 @@
+Jon Osborne
+Email: jon.osborne.31@email.com
+Phone: +91-8838631464
+Location: Lucknow, India
+
+PROFESSIONAL SUMMARY
+Motivated Salesforce professional with 3 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Salesforce Administrator | Wipro | 2022-2024
+• Managed user accounts, profiles, and permission sets for organization of 200+ users
+• Configured custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Implemented basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• Provided user training and support for Salesforce adoption
+• Documented business processes and created user guides
+
+
+
+TECHNICAL SKILLS
+Data Loader, Dashboards, Workflow Rules, Validation Rules, Process Builder, Communication, Java, Scrum, Project Management
+
+CERTIFICATIONS
+• Salesforce Certified Administrator
+
+
+EDUCATION
+Bachelor of Technology in Information Technology
+Graduated: 2022

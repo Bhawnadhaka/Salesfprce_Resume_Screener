@@ -1,0 +1,40 @@
+Robert Faulkner
+Email: robert.faulkner.25@email.com
+Phone: +91-7391730829
+Location: Pune, India
+
+PROFESSIONAL SUMMARY
+Experienced DevOps Engineer with 4 years of expertise in software development, 
+system design, and project delivery. Passionate about building scalable applications and 
+working with cutting-edge technologies.
+
+WORK EXPERIENCE
+
+DevOps Engineer | Deloitte | 2020-2024
+• Developed and maintained web applications using modern frameworks and technologies
+• Built RESTful APIs and microservices architecture for scalable backend systems
+• Implemented responsive frontend interfaces with excellent user experience
+• Collaborated with cross-functional teams including designers, product managers, and QA
+• Participated in code reviews, testing, and deployment processes
+• Optimized application performance and database queries for improved efficiency
+• Mentored junior developers and contributed to technical documentation
+
+
+Software Developer | Salesforce | 2018-2020
+• Developed web applications using various programming languages and frameworks
+• Worked on database design, optimization, and data migration projects
+• Implemented automated testing and continuous integration processes
+• Collaborated with business stakeholders to understand and deliver requirements
+
+
+TECHNICAL SKILLS
+Project Management, Teamwork, Git, Communication, Elasticsearch, PostgreSQL, Microservices, Docker, Flask, React
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Graduated: 2018
+
+PROJECTS
+• Built e-commerce platform with payment gateway integration
+• Developed real-time chat application using WebSocket technology
+• Created data analytics dashboard for business intelligence

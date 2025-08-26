@@ -1,0 +1,39 @@
+Martha Maldonado
+Email: martha.maldonado.66@email.com
+Phone: +91-9315218618
+Location: Pune, India
+
+PROFESSIONAL SUMMARY
+Motivated Salesforce professional with 1 year of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Junior Salesforce Developer | Deloitte | 2023-2024
+
+• Configured custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Supported basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• 
+• Documented business processes and created user guides
+
+
+ACADEMIC PROJECTS (if applicable)
+• Built a custom Salesforce application for student management system
+• Created automated workflows for leave management process
+• Developed reports and dashboards for academic performance tracking
+
+
+TECHNICAL SKILLS
+Data Loader, Reports, Workflow Rules, Validation Rules, Dashboards, Salesforce, CSS, Teamwork, Python, Scrum, HTML, Communication
+
+CERTIFICATIONS
+• Salesforce Certified Platform Developer I
+• Salesforce Certified Administrator
+
+
+EDUCATION
+Bachelor of Technology in Information Technology
+Graduated: 2022

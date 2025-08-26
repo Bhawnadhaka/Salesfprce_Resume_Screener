@@ -1,0 +1,34 @@
+Mark Hale
+Email: mark.hale.49@email.com
+Phone: +91-9201162855
+Location: Ahmedabad, India
+
+PROFESSIONAL SUMMARY
+Experienced System Administrator with 1 years of expertise in software development, 
+system design, and project delivery. Passionate about building scalable applications and 
+working with cutting-edge technologies.
+
+WORK EXPERIENCE
+
+System Administrator | Salesforce | 2023-2024
+• Developed and maintained web applications using modern frameworks and technologies
+• Built RESTful APIs and microservices architecture for scalable backend systems
+• Implemented responsive frontend interfaces with excellent user experience
+• Collaborated with cross-functional teams including designers, product managers, and QA
+• Participated in code reviews, testing, and deployment processes
+• Optimized application performance and database queries for improved efficiency
+• Mentored junior developers and contributed to technical documentation
+
+
+
+TECHNICAL SKILLS
+HTML, Git, JavaScript, Python, SQL, Docker, Django, MongoDB, Redis, AWS, PostgreSQL, React
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Graduated: 2023
+
+PROJECTS
+• Built e-commerce platform with payment gateway integration
+• Developed real-time chat application using WebSocket technology
+• Created data analytics dashboard for business intelligence

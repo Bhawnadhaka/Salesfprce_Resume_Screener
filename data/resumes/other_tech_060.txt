@@ -1,0 +1,40 @@
+Ryan Randall
+Email: ryan.randall.2@email.com
+Phone: +91-8595334497
+Location: Jaipur, India
+
+PROFESSIONAL SUMMARY
+Experienced System Administrator with 6 years of expertise in software development, 
+system design, and project delivery. Passionate about building scalable applications and 
+working with cutting-edge technologies.
+
+WORK EXPERIENCE
+
+System Administrator | Infosys | 2018-2024
+• Developed and maintained web applications using modern frameworks and technologies
+• Built RESTful APIs and microservices architecture for scalable backend systems
+• Implemented responsive frontend interfaces with excellent user experience
+• Collaborated with cross-functional teams including designers, product managers, and QA
+• Participated in code reviews, testing, and deployment processes
+• Optimized application performance and database queries for improved efficiency
+• Mentored junior developers and contributed to technical documentation
+
+
+Software Developer | Oracle | 2016-2018
+• Developed web applications using various programming languages and frameworks
+• Worked on database design, optimization, and data migration projects
+• Implemented automated testing and continuous integration processes
+• Collaborated with business stakeholders to understand and deliver requirements
+
+
+TECHNICAL SKILLS
+CSS, Teamwork, Agile, Git, Flask, Microservices, GraphQL, Azure, Spring Boot, Docker, Django, MySQL
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Graduated: 2023
+
+PROJECTS
+• Built e-commerce platform with payment gateway integration
+• Developed real-time chat application using WebSocket technology
+• Created data analytics dashboard for business intelligence

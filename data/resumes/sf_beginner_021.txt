@@ -1,0 +1,36 @@
+Angela Diaz
+Email: angela.diaz.95@email.com
+Phone: +91-9628991996
+Location: Delhi, India
+
+PROFESSIONAL SUMMARY
+Recent graduate with 0 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Intern - Salesforce | Oracle | 2024 (6 months)
+
+• Assisted in configuring custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Supported basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• 
+• 
+
+
+ACADEMIC PROJECTS (if applicable)
+• Built a custom Salesforce application for student management system
+• Created automated workflows for leave management process
+• Developed reports and dashboards for academic performance tracking
+
+
+TECHNICAL SKILLS
+Salesforce, Dashboards, Validation Rules, Custom Objects, HTML, Teamwork, JavaScript, Project Management, CSS
+
+
+
+EDUCATION
+Bachelor of Technology in Information Technology
+Graduated: 2021

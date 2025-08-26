@@ -1,0 +1,33 @@
+Sandra Gates
+Email: sandra.gates.44@email.com
+Phone: +91-9586383821
+Location: Lucknow, India
+
+PROFESSIONAL SUMMARY
+Motivated Salesforce professional with 3 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Salesforce Administrator | Wipro | 2022-2024
+• Managed user accounts, profiles, and permission sets for organization of 200+ users
+• Configured custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Implemented basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• Provided user training and support for Salesforce adoption
+• Documented business processes and created user guides
+
+
+
+TECHNICAL SKILLS
+Validation Rules, Custom Objects, Process Builder, Workflow Rules, Reports, Data Loader, Python, CSS, Teamwork, Java, Project Management, SQL
+
+CERTIFICATIONS
+• Salesforce Certified Platform Developer I
+
+
+EDUCATION
+Bachelor of Technology in Information Technology
+Graduated: 2020

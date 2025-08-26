@@ -1,0 +1,179 @@
+{
+  "analysis_summary": {
+    "total_resumes_processed": 151,
+    "average_experience_years": 3.16,
+    "average_overall_score": 0.341,
+    "average_skills_per_resume": 7.4
+  },
+  "score_distribution": {
+    "25th_percentile": 0.257,
+    "median": 0.292,
+    "75th_percentile": 0.378,
+    "95th_percentile": 0.624
+  },
+  "relevance_breakdown": {
+    "Moderate": 28,
+    "Irrelevant": 123
+  },
+  "experience_breakdown": {
+    "Junior (0-2 years)": 66,
+    "Senior (5+ years)": 28,
+    "Mid-level (2-5 years)": 57
+  },
+  "top_10_skills": {
+    "salesforce": 99,
+    "integration": 91,
+    "process builder": 91,
+    "data loader": 91,
+    "workflow": 90,
+    "administrator": 80,
+    "platform developer": 58,
+    "git": 55,
+    "validation rules": 51,
+    "apex": 31
+  },
+  "location_breakdown": {
+    "Lucknow": 18,
+    "Bangalore": 17,
+    "Mumbai": 15,
+    "Chennai": 14,
+    "Ahmedabad": 14,
+    "Jaipur": 13,
+    "Indore": 13,
+    "Kolkata": 9,
+    "Pune": 8,
+    "Hyderabad": 7
+  },
+  "top_10_candidates": [
+    {
+      "rank": 1,
+      "name": "Kristin Hebert",
+      "email": "kristin.hebert.96@email.com",
+      "experience_years": 6,
+      "overall_score": 0.69,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "technical architect",
+        "system architect"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Misty Fields",
+      "email": "misty.fields.73@email.com",
+      "experience_years": 6,
+      "overall_score": 0.648,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "validation rules",
+        "technical architect"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Kimberly Graham",
+      "email": "kimberly.graham.98@email.com",
+      "experience_years": 5,
+      "overall_score": 0.636,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "validation rules",
+        "technical architect"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Shannon Bennett",
+      "email": "shannon.bennett.17@email.com",
+      "experience_years": 6,
+      "overall_score": 0.635,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "validation rules",
+        "technical architect"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Laurie Weaver",
+      "email": "laurie.weaver.44@email.com",
+      "experience_years": 5,
+      "overall_score": 0.633,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "validation rules",
+        "technical architect"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "David Hill",
+      "email": "david.hill.76@email.com",
+      "experience_years": 4,
+      "overall_score": 0.632,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "technical architect",
+        "soap api"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "James Nguyen",
+      "email": "james.nguyen.27@email.com",
+      "experience_years": 4,
+      "overall_score": 0.625,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "technical architect",
+        "soap api"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Priscilla Farley",
+      "email": "priscilla.farley.25@email.com",
+      "experience_years": 4,
+      "overall_score": 0.625,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "system architect",
+        "soap api"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Andrea Ellis",
+      "email": "andrea.ellis.52@email.com",
+      "experience_years": 6,
+      "overall_score": 0.623,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "soap api",
+        "app builder"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Cody Davis",
+      "email": "cody.davis.md.10@email.com",
+      "experience_years": 6,
+      "overall_score": 0.621,
+      "relevance_class": "Moderate",
+      "top_skills": [
+        "apex",
+        "technical architect",
+        "soap api"
+      ]
+    }
+  ]
+}

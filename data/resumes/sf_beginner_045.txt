@@ -1,0 +1,31 @@
+Joseph Lopez
+Email: joseph.lopez.63@email.com
+Phone: +91-9399116690
+Location: Ahmedabad, India
+
+PROFESSIONAL SUMMARY
+Motivated Salesforce professional with 2 years of experience 
+in Salesforce administration and configuration. Passionate about learning and implementing 
+Salesforce best practices to drive business efficiency.
+
+WORK EXPERIENCE
+
+Salesforce Administrator | Capgemini | 2022-2024
+• Managed user accounts, profiles, and permission sets for organization of 200+ users
+• Configured custom objects, fields, and page layouts
+• Created and maintained reports and dashboards for sales and management teams
+• Implemented basic workflow rules and process builder automation
+• Performed data imports, exports, and cleanup activities using Data Loader
+• Provided user training and support for Salesforce adoption
+• Documented business processes and created user guides
+
+
+
+TECHNICAL SKILLS
+Custom Objects, Validation Rules, Data Loader, Salesforce, Process Builder, Java, Agile, Python, CSS, HTML, Communication
+
+
+
+EDUCATION
+Bachelor of Technology in Computer Science
+Graduated: 2024

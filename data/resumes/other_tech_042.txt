@@ -1,0 +1,34 @@
+Rebecca Mcgee
+Email: rebecca.mcgee.68@email.com
+Phone: +91-8085713179
+Location: Kochi, India
+
+PROFESSIONAL SUMMARY
+Experienced Full Stack Developer with 3 years of expertise in software development, 
+system design, and project delivery. Passionate about building scalable applications and 
+working with cutting-edge technologies.
+
+WORK EXPERIENCE
+
+Full Stack Developer | HCL Technologies | 2021-2024
+• Developed and maintained web applications using modern frameworks and technologies
+• Built RESTful APIs and microservices architecture for scalable backend systems
+• Implemented responsive frontend interfaces with excellent user experience
+• Collaborated with cross-functional teams including designers, product managers, and QA
+• Participated in code reviews, testing, and deployment processes
+• Optimized application performance and database queries for improved efficiency
+• Mentored junior developers and contributed to technical documentation
+
+
+
+TECHNICAL SKILLS
+Project Management, Git, Agile, Python, JavaScript, AWS, Azure, Microservices, Django, GraphQL, Elasticsearch
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+Graduated: 2022
+
+PROJECTS
+• Built e-commerce platform with payment gateway integration
+• Developed real-time chat application using WebSocket technology
+• Created data analytics dashboard for business intelligence
